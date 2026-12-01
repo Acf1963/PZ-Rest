@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Ilustração editorial — Carta de Espumantes, Vinhos e Bebidas">
+  <rect width="800" height="600" fill="#F7F3ED"/>
+  <circle cx="400" cy="295" r="180" fill="#FFFFFF" stroke="#C4C5D5" stroke-width="1.5"/>
+  <!-- Wine bottle & flute -->
+  <g transform="translate(310, 145)">
+    <path d="M40 0 H62 V65 L82 105 V290 C82 302 72 310 51 310 C30 310 20 302 20 290 V105 L40 65 Z" fill="#002477" fill-opacity="0.9"/>
+    <rect x="26" y="145" width="50" height="75" rx="3" fill="#FDF9F3"/>
+    <text x="51" y="188" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#002477">PZ</text>
+  </g>
+  <g transform="translate(435, 225)">
+    <path d="M12 0 H56 L50 85 C48 106 38 116 34 116 C30 116 20 106 18 85 Z" fill="#FFDBC9" fill-opacity="0.85" stroke="#8F4D21" stroke-width="2"/>
+    <line x1="34" y1="116" x2="34" y2="215" stroke="#12399F" stroke-width="3"/>
+    <ellipse cx="34" cy="218" rx="28" ry="8" fill="#12399F" fill-opacity="0.75"/>
+  </g>
+  <text x="400" y="535" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#002477" opacity="0.85">Espumantes, Vinhos &amp; Bebidas</text>
+</svg>

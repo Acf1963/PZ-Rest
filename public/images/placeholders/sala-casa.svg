@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Ilustração editorial — Sala de Refeições PZ Rest no Zango 2">
+  <rect width="800" height="600" fill="#F1EDE7"/>
+  <!-- Architectural arch windows -->
+  <path d="M140 390 V170 C140 115 190 85 245 85 C300 85 350 115 350 170 V390 Z" fill="#FDF9F3" stroke="#C4C5D5" stroke-width="2"/>
+  <path d="M450 390 V170 C450 115 500 85 555 85 C610 85 660 115 660 170 V390 Z" fill="#FDF9F3" stroke="#C4C5D5" stroke-width="2"/>
+  <!-- Dining table silhouette -->
+  <rect x="170" y="370" width="460" height="24" rx="6" fill="#8F4D21"/>
+  <rect x="240" y="394" width="22" height="90" fill="#532200"/>
+  <rect x="538" y="394" width="22" height="90" fill="#532200"/>
+  <!-- Tableware -->
+  <ellipse cx="320" cy="364" rx="34" ry="8" fill="#FFFFFF" stroke="#12399F" stroke-width="1.5"/>
+  <ellipse cx="480" cy="364" rx="34" ry="8" fill="#FFFFFF" stroke="#12399F" stroke-width="1.5"/>
+  <rect x="385" y="335" width="30" height="35" rx="4" fill="#002477"/>
+  <text x="400" y="540" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#002477" opacity="0.85">PZ Rest · Pérola do Zango</text>
+</svg>

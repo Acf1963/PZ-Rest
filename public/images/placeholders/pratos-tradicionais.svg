@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Ilustração editorial — Outros Pratos Tradicionais">
+  <rect width="800" height="600" fill="#F7F3ED"/>
+  <rect x="175" y="135" width="450" height="310" rx="28" fill="#FFFFFF" stroke="#C4C5D5" stroke-width="2"/>
+  <rect x="200" y="160" width="400" height="260" rx="20" fill="#FDF9F3" stroke="#8F4D21" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M270 305 C270 245 340 220 410 230 C475 240 520 270 520 315 C520 355 455 370 390 365 C315 360 270 340 270 305 Z" fill="#8F4D21" fill-opacity="0.85"/>
+  <path d="M295 275 L485 330 M325 255 L495 305 M290 310 L445 352" stroke="#532200" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+  <text x="400" y="535" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#532200" opacity="0.85">Cozinha Tradicional na Brasa</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Ilustração editorial — Sobremesas Caseiras">
+  <rect width="800" height="600" fill="#FDF9F3"/>
+  <ellipse cx="400" cy="360" rx="185" ry="52" fill="#FFFFFF" stroke="#C4C5D5" stroke-width="2"/>
+  <ellipse cx="400" cy="356" rx="145" ry="36" fill="#F1EDE7" stroke="#12399F" stroke-opacity="0.25" stroke-width="1.5"/>
+  <!-- Pudim / Sobremesa -->
+  <path d="M310 345 L335 235 C365 225 435 225 465 235 L490 345 C445 365 355 365 310 345 Z" fill="#E4A94D"/>
+  <path d="M335 235 C365 225 435 225 465 235 C455 255 345 255 335 235 Z" fill="#7B2600"/>
+  <text x="400" y="535" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#532200" opacity="0.85">Sobremesas Caseiras da Casa</text>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "PZ Rest — Pérola do Zango",
+  "description": "Restaurante português em Zango 2, próximo ao BPC, especializado em Leitão à Bairrada assado em forno a lenha. Consulte a ementa e faça reservas ou encomendas pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

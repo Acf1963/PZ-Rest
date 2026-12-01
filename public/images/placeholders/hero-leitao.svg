@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Ilustração editorial — Leitão à Bairrada em Forno a Lenha">
+  <defs>
+    <linearGradient id="bgHero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#221D1A"/>
+      <stop offset="55%" stop-color="#3A2418"/>
+      <stop offset="100%" stop-color="#561800"/>
+    </linearGradient>
+    <radialGradient id="emberGlow" cx="68%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#D97736" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#8F4D21" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#221D1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bgHero)"/>
+  <rect width="1280" height="720" fill="url(#emberGlow)"/>
+  <!-- Subtle architectural oven arch on the right -->
+  <g transform="translate(690, 95)" opacity="0.9">
+    <path d="M60 470 V210 C60 80 180 20 270 20 C360 20 480 80 480 210 V470 Z" fill="#181411" stroke="#8F4D21" stroke-width="3"/>
+    <path d="M95 470 V220 C95 115 190 60 270 60 C350 60 445 115 445 220 V470 Z" fill="#2A170D" stroke="#C47B45" stroke-opacity="0.35" stroke-width="1.5"/>
+    <!-- Warm fire glow -->
+    <ellipse cx="270" cy="405" rx="140" ry="38" fill="#8F4D21" fill-opacity="0.35"/>
+    <path d="M210 400 C215 350 245 335 250 300 C272 325 278 355 292 320 C315 348 328 378 325 402 Z" fill="#E89A5B" fill-opacity="0.42"/>
+    <!-- Platter silhouette -->
+    <ellipse cx="270" cy="455" rx="195" ry="26" fill="#3B2B22" stroke="#D5A67E" stroke-opacity="0.45" stroke-width="2"/>
+    <ellipse cx="270" cy="449" rx="150" ry="16" fill="#8F4D21" fill-opacity="0.55"/>
+  </g>
+  <!-- Subtle frame border -->
+  <rect x="28" y="28" width="1224" height="664" rx="12" fill="none" stroke="#F4F0EA" stroke-opacity="0.12" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Ilustração editorial — Leitão à Bairrada">
+  <defs>
+    <linearGradient id="linen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF9F3"/>
+      <stop offset="100%" stop-color="#EFE8DD"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#linen)"/>
+  <!-- Ceramic platter -->
+  <ellipse cx="400" cy="305" rx="255" ry="155" fill="#FFFFFF" stroke="#C4C5D5" stroke-width="2"/>
+  <ellipse cx="400" cy="305" rx="220" ry="125" fill="#F7F3ED" stroke="#12399F" stroke-opacity="0.28" stroke-width="2"/>
+  <!-- Roasted portion illustration -->
+  <path d="M275 295 C275 245 340 220 420 225 C490 230 530 265 525 310 C520 355 460 375 385 370 C310 365 275 335 275 295 Z" fill="#8F4D21" fill-opacity="0.88"/>
+  <path d="M300 282 C335 258 430 255 495 280" stroke="#FFDBC9" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.65"/>
+  <!-- Orange slices & potatoes accents -->
+  <circle cx="245" cy="325" r="24" fill="#E8954A" fill-opacity="0.85" stroke="#8F4D21" stroke-width="1.5"/>
+  <circle cx="545" cy="275" r="22" fill="#E8954A" fill-opacity="0.85" stroke="#8F4D21" stroke-width="1.5"/>
+  <circle cx="485" cy="365" r="17" fill="#E5C07B" stroke="#8F4D21" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="515" cy="350" r="15" fill="#E5C07B" stroke="#8F4D21" stroke-opacity="0.4" stroke-width="1.5"/>
+  <text x="400" y="535" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#002477" opacity="0.85">Leitão à Bairrada · Pele Estaladiça</text>
+</svg>

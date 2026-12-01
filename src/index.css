@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Action Colors (PZ Rest Design System) */
+  --color-whatsapp: #0E7A3E;
+  --color-on-whatsapp: #FFFFFF;
+
+  --color-primary: #002477;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #12399F;
+  --color-on-primary-container: #FFFFFF;
+
+  --color-secondary: #8F4D21;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #FFDBC9;
+  --color-on-secondary-container: #532200;
+
+  --color-tertiary: #561800;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #7B2600;
+  --color-on-tertiary-container: #FFDBCF;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-background: #FDF9F3;
+  --color-on-background: #1C1C18;
+  --color-surface: #FDF9F3;
+  --color-surface-dim: #DDDAD4;
+  --color-surface-bright: #FDF9F3;
+
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F7F3ED;
+  --color-surface-container: #F1EDE7;
+  --color-surface-container-high: #EBE8E2;
+  --color-surface-container-highest: #E6E2DC;
+
+  --color-on-surface: #1C1C18;
+  --color-surface-variant: #E1E1F1;
+  --color-on-surface-variant: #444653;
+  --color-outline: #747684;
+  --color-outline-variant: #C4C5D5;
+
+  --color-inverse-surface: #31302D;
+  --color-inverse-on-surface: #F4F0EA;
+  --color-inverse-primary: #B6C4FF;
+
+  /* Typography */
+  --font-display: "Crimson Pro", Georgia, serif;
+  --font-headline: "Crimson Pro", Georgia, serif;
+  --font-body: "Lato", system-ui, -apple-system, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Subtle horizontal scrollbar hiding for mobile category filter tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
