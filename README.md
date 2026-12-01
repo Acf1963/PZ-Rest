@@ -57,7 +57,18 @@ git push -u origin main
 
 ---
 
-## 4. Deploy na Vercel
+## 4. Publicar no GitHub Pages (`https://<utilizador>.github.io/<repositorio>/`)
+
+O projeto já inclui o workflow `.github/workflows/deploy.yml` para compilar e publicar automaticamente a pasta `dist` no GitHub Pages:
+
+1. Envie o código para o ramo `main` no GitHub.
+2. No repositório do GitHub, aceda a **Settings → Pages**.
+3. Em **Build and deployment → Source**, selecione **GitHub Actions**.
+4. Aguarde a conclusão do workflow em **Actions** e aceda ao endereço gerado (ex.: `https://acf1963.github.io/PZ-Rest/`).
+
+---
+
+## 5. Deploy na Vercel
 
 1. Aceda a [vercel.com](https://vercel.com) e importe o repositório do **GitHub**.
 2. A Vercel deteta automaticamente o projeto **Vite**:

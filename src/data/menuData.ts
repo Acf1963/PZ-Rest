@@ -36,6 +36,12 @@ export interface GalleryItem {
   imageAlt: string;
 }
 
+const withBase = (assetPath: string) => {
+  const base = import.meta.env.BASE_URL || '/';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  return `${normalizedBase}${assetPath.replace(/^\/+/, '')}`;
+};
+
 /**
  * Dados centrais do restaurante PZ Rest — Pérola do Zango.
  * Atualize contactos, horários ou coordenadas apenas neste ficheiro.
@@ -57,7 +63,7 @@ export const RESTAURANT_INFO = {
   googleMapsEmbedUrl:
     'https://maps.google.com/maps?q=-9.023454,13.406355&z=16&output=embed',
   openingHours: 'Terça a Domingo: 11h30 – 22h30',
-  logoSrc: '/assets/aistudio/PZ_lg_01_8b71fbc9.png',
+  logoSrc: withBase('assets/aistudio/PZ_lg_01_8b71fbc9.png'),
 };
 
 const STITCH_PHOTOS = {
@@ -86,13 +92,13 @@ const STITCH_PHOTOS = {
 export const MEDIA_SLOTS = {
   hero: {
     imageSrc: STITCH_PHOTOS.heroLeitao,
-    fallbackSrc: '/images/placeholders/hero-leitao.svg',
+    fallbackSrc: withBase('images/placeholders/hero-leitao.svg'),
     imageAlt:
       'Leitão à Bairrada assado em forno a lenha servido com batata frita às rodelas, salada mista e laranja',
   },
   woodOven: {
     imageSrc: STITCH_PHOTOS.fornoLenha,
-    fallbackSrc: '/images/placeholders/forno-lenha.svg',
+    fallbackSrc: withBase('images/placeholders/forno-lenha.svg'),
     imageAlt: 'Forno tradicional português em tijolo aquecido a lenha com brasas vivas',
   },
 };
@@ -165,7 +171,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Porção individual de leitão à Bairrada com pele estaladiça, batata frita às rodelas, salada mista e laranja.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.leitaoBairrada,
-    fallbackSrc: '/images/placeholders/leitao-bairrada.svg',
+    fallbackSrc: withBase('images/placeholders/leitao-bairrada.svg'),
     imageAlt: 'Dose Individual de Leitão à Bairrada com batata frita e laranja',
   },
   {
@@ -176,7 +182,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Porção generosa para partilhar entre duas pessoas, servida com todos os acompanhamentos tradicionais.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.heroLeitao,
-    fallbackSrc: '/images/placeholders/leitao-bairrada.svg',
+    fallbackSrc: withBase('images/placeholders/leitao-bairrada.svg'),
     imageAlt: 'Meia Dose de Leitão à Bairrada para duas pessoas',
   },
   {
@@ -187,7 +193,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Travessa familiar de leitão assado em forno a lenha para grupos, com batata frita caseira, salada e laranja.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.leitaoBairrada,
-    fallbackSrc: '/images/placeholders/leitao-bairrada.svg',
+    fallbackSrc: withBase('images/placeholders/leitao-bairrada.svg'),
     imageAlt: 'Dose para Família de Leitão à Bairrada para quatro pessoas',
   },
   {
@@ -198,7 +204,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Leitão inteiro assado lentamente em forno a lenha sob encomenda prévia via WhatsApp +244 937 455 920.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.fornoLenha,
-    fallbackSrc: '/images/placeholders/forno-lenha.svg',
+    fallbackSrc: withBase('images/placeholders/forno-lenha.svg'),
     imageAlt: 'Leitão inteiro assado em forno a lenha sob encomenda',
     isPreOrder: true,
   },
@@ -212,7 +218,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Pão tradicional acabado de sair quente, servido com manteiga temperada da casa.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.entradasPetiscos,
-    fallbackSrc: '/images/placeholders/entradas-petiscos.svg',
+    fallbackSrc: withBase('images/placeholders/entradas-petiscos.svg'),
     imageAlt: 'Pão caseiro quente tradicional',
   },
   {
@@ -223,7 +229,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Azeitonas selecionadas marinadas com azeite virgem, alho esmagado e ervas aromáticas.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.entradasPetiscos,
-    fallbackSrc: '/images/placeholders/entradas-petiscos.svg',
+    fallbackSrc: withBase('images/placeholders/entradas-petiscos.svg'),
     imageAlt: 'Azeitonas temperadas da casa',
   },
   {
@@ -234,7 +240,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Chouriço português assado na hora, fatiado e acompanhado de pão rústico.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.entradasPetiscos,
-    fallbackSrc: '/images/placeholders/entradas-petiscos.svg',
+    fallbackSrc: withBase('images/placeholders/entradas-petiscos.svg'),
     imageAlt: 'Chouriço tradicional assado',
   },
   {
@@ -245,7 +251,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Salgados artesanais de massa leve e recheio cremoso de leitão desfiado ou marisco.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.entradasPetiscos,
-    fallbackSrc: '/images/placeholders/entradas-petiscos.svg',
+    fallbackSrc: withBase('images/placeholders/entradas-petiscos.svg'),
     imageAlt: 'Rissóis de leitão ou marisco estaladiços',
   },
   {
@@ -256,7 +262,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Croquetes dourados por fora e macios por dentro, preparados com carne estufada.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.entradasPetiscos,
-    fallbackSrc: '/images/placeholders/entradas-petiscos.svg',
+    fallbackSrc: withBase('images/placeholders/entradas-petiscos.svg'),
     imageAlt: 'Croquetes de carne tradicionais',
   },
 
@@ -269,7 +275,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Frango temperado com alho, limão e ervas, assado no forno ou na brasa com guarnição à escolha.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.pratosTradicionais,
-    fallbackSrc: '/images/placeholders/pratos-tradicionais.svg',
+    fallbackSrc: withBase('images/placeholders/pratos-tradicionais.svg'),
     imageAlt: 'Frango assado no forno ou na brasa',
   },
   {
@@ -280,7 +286,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Corte suculento grelhado na brasa viva, servido com batata caseira e salada fresca.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.pratosTradicionais,
-    fallbackSrc: '/images/placeholders/pratos-tradicionais.svg',
+    fallbackSrc: withBase('images/placeholders/pratos-tradicionais.svg'),
     imageAlt: 'Costelinha ou entremeada grelhada na brasa',
   },
   {
@@ -291,7 +297,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Sugestão rotativa diária inspirada na cozinha tradicional portuguesa e nos sabores da casa.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.pratosTradicionais,
-    fallbackSrc: '/images/placeholders/pratos-tradicionais.svg',
+    fallbackSrc: withBase('images/placeholders/pratos-tradicionais.svg'),
     imageAlt: 'Prato do Dia da cozinha tradicional',
   },
 
@@ -304,7 +310,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Receita tradicional portuguesa de textura sedosa com calda de caramelo escuro.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.sobremesas,
-    fallbackSrc: '/images/placeholders/sobremesas.svg',
+    fallbackSrc: withBase('images/placeholders/sobremesas.svg'),
     imageAlt: 'Pudim de ovos caseiro com caramelo',
   },
   {
@@ -315,7 +321,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Mousse arejada e rica em cacau, preparada diariamente na nossa cozinha.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.sobremesas,
-    fallbackSrc: '/images/placeholders/sobremesas.svg',
+    fallbackSrc: withBase('images/placeholders/sobremesas.svg'),
     imageAlt: 'Mousse de chocolate caseira',
   },
   {
@@ -326,7 +332,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Seleção refrescante de fruta tropical e da época cortada no dia.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.sobremesas,
-    fallbackSrc: '/images/placeholders/sobremesas.svg',
+    fallbackSrc: withBase('images/placeholders/sobremesas.svg'),
     imageAlt: 'Salada de fruta fresca da época',
   },
 
@@ -339,7 +345,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'A harmonização clássica da Bairrada para equilibrar a crocância e o sabor do leitão assado.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.vinhosBebidas,
-    fallbackSrc: '/images/placeholders/vinhos-bebidas.svg',
+    fallbackSrc: withBase('images/placeholders/vinhos-bebidas.svg'),
     imageAlt: 'Garrafa de Espumante Bruto ou Meio-Seco',
   },
   {
@@ -350,7 +356,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Taça individual de espumante servida bem fresca à temperatura ideal.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.vinhosBebidas,
-    fallbackSrc: '/images/placeholders/vinhos-bebidas.svg',
+    fallbackSrc: withBase('images/placeholders/vinhos-bebidas.svg'),
     imageAlt: 'Espumante servido a copo',
   },
   {
@@ -361,7 +367,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Seleção de tintos portugueses encorpados e elegantes para acompanhar assados e grelhados.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.vinhosBebidas,
-    fallbackSrc: '/images/placeholders/vinhos-bebidas.svg',
+    fallbackSrc: withBase('images/placeholders/vinhos-bebidas.svg'),
     imageAlt: 'Vinho Tinto Português servido em garrafa ou copo',
   },
   {
@@ -372,7 +378,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Branco fresco e aromático com acidez equilibrada para entradas, mariscos e pratos leves.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.vinhosBebidas,
-    fallbackSrc: '/images/placeholders/vinhos-bebidas.svg',
+    fallbackSrc: withBase('images/placeholders/vinhos-bebidas.svg'),
     imageAlt: 'Vinho Branco Português servido fresco',
   },
   {
@@ -383,7 +389,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Rosé leve e frutado, servido bem fresco para refeições descontraídas.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.vinhosBebidas,
-    fallbackSrc: '/images/placeholders/vinhos-bebidas.svg',
+    fallbackSrc: withBase('images/placeholders/vinhos-bebidas.svg'),
     imageAlt: 'Vinho Rosé servido bem fresco',
   },
 
@@ -395,7 +401,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: 'Servida bem gelada em garrafa ou lata.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.vinhosBebidas,
-    fallbackSrc: '/images/placeholders/vinhos-bebidas.svg',
+    fallbackSrc: withBase('images/placeholders/vinhos-bebidas.svg'),
     imageAlt: 'Cerveja nacional bem gelada',
   },
   {
@@ -405,7 +411,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: 'Seleção variada de cervejas portuguesas e internacionais.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.vinhosBebidas,
-    fallbackSrc: '/images/placeholders/vinhos-bebidas.svg',
+    fallbackSrc: withBase('images/placeholders/vinhos-bebidas.svg'),
     imageAlt: 'Cerveja importada em garrafa',
   },
   {
@@ -416,7 +422,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Sangria aromática preparada na hora com fruta fresca, especiarias e bastante gelo.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.vinhosBebidas,
-    fallbackSrc: '/images/placeholders/vinhos-bebidas.svg',
+    fallbackSrc: withBase('images/placeholders/vinhos-bebidas.svg'),
     imageAlt: 'Sangria da Casa servida em jarro ou copo',
   },
 
@@ -428,7 +434,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: 'Garrafa individual ou familiar, natural ou fresca.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.vinhosBebidas,
-    fallbackSrc: '/images/placeholders/vinhos-bebidas.svg',
+    fallbackSrc: withBase('images/placeholders/vinhos-bebidas.svg'),
     imageAlt: 'Água mineral com ou sem gás',
   },
   {
@@ -438,7 +444,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: 'Variedades clássicas servidas frescas com gelo e limão.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.vinhosBebidas,
-    fallbackSrc: '/images/placeholders/vinhos-bebidas.svg',
+    fallbackSrc: withBase('images/placeholders/vinhos-bebidas.svg'),
     imageAlt: 'Refrigerantes frescos',
   },
   {
@@ -449,7 +455,7 @@ export const MENU_ITEMS: MenuItem[] = [
       'Sumos espremidos ou preparados no dia com fruta fresca local.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.vinhosBebidas,
-    fallbackSrc: '/images/placeholders/vinhos-bebidas.svg',
+    fallbackSrc: withBase('images/placeholders/vinhos-bebidas.svg'),
     imageAlt: 'Sumos naturais da casa',
   },
   {
@@ -459,7 +465,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: 'Café aromático servido curto, normal ou cheio.',
     price: '00.000 Kz',
     imageSrc: STITCH_PHOTOS.vinhosBebidas,
-    fallbackSrc: '/images/placeholders/vinhos-bebidas.svg',
+    fallbackSrc: withBase('images/placeholders/vinhos-bebidas.svg'),
     imageAlt: 'Café expresso ou bica tradicional',
   },
 ];
@@ -470,7 +476,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Leitão à Bairrada',
     caption: 'Leitão assado no forno a lenha com batata às rodelas e laranja',
     imageSrc: STITCH_PHOTOS.leitaoBairrada,
-    fallbackSrc: '/images/placeholders/leitao-bairrada.svg',
+    fallbackSrc: withBase('images/placeholders/leitao-bairrada.svg'),
     imageAlt: 'Travessa de Leitão à Bairrada com batata às rodelas e laranja',
   },
   {
@@ -478,7 +484,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Forno a Lenha',
     caption: 'Forno tradicional de tijolo aquecido a lenha selecionada',
     imageSrc: STITCH_PHOTOS.fornoLenha,
-    fallbackSrc: '/images/placeholders/forno-lenha.svg',
+    fallbackSrc: withBase('images/placeholders/forno-lenha.svg'),
     imageAlt: 'Forno tradicional português em tijolo com brasas',
   },
   {
@@ -486,7 +492,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'A Nossa Sala',
     caption: 'Espaço acolhedor no Zango 2, próximo ao BPC',
     imageSrc: STITCH_PHOTOS.salaCasa,
-    fallbackSrc: '/images/placeholders/sala-casa.svg',
+    fallbackSrc: withBase('images/placeholders/sala-casa.svg'),
     imageAlt: 'Sala de refeições do PZ Rest no Zango 2',
   },
   {
@@ -494,7 +500,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Entradas & Petiscos',
     caption: 'Pão caseiro quente, azeitonas temperadas e chouriço assado',
     imageSrc: STITCH_PHOTOS.entradasPetiscos,
-    fallbackSrc: '/images/placeholders/entradas-petiscos.svg',
+    fallbackSrc: withBase('images/placeholders/entradas-petiscos.svg'),
     imageAlt: 'Entradas tradicionais portuguesas',
   },
   {
@@ -502,7 +508,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Espumantes & Vinhos',
     caption: 'Carta de espumantes frescos e vinhos portugueses',
     imageSrc: STITCH_PHOTOS.vinhosBebidas,
-    fallbackSrc: '/images/placeholders/vinhos-bebidas.svg',
+    fallbackSrc: withBase('images/placeholders/vinhos-bebidas.svg'),
     imageAlt: 'Espumante e vinho português da casa',
   },
   {
@@ -510,7 +516,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Sobremesas da Casa',
     caption: 'Pudim de ovos caseiro e mousse de chocolate',
     imageSrc: STITCH_PHOTOS.sobremesas,
-    fallbackSrc: '/images/placeholders/sobremesas.svg',
+    fallbackSrc: withBase('images/placeholders/sobremesas.svg'),
     imageAlt: 'Sobremesa tradicional portuguesa',
   },
 ];
